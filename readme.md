@@ -4,7 +4,7 @@ Um script Python simples que organiza sua pasta de Downloads, movendo arquivos p
 
 ## O Problema
 
-A pasta "Downloads" se torna caótica rapidamente, misturando imagens, documentos, instaladores e arquivos `.zip`. Esta ferramenta resolve isso.
+A pasta Downloads se torna caótica rapidamente, misturando imagens, documentos, instaladores e arquivos `.zip`. Esta ferramenta resolve isso.
 
 ## Como Usar
 
